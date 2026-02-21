@@ -1,0 +1,42 @@
+{
+  "traffic": {
+    "currentSpeed": 42,
+    "delay": 8,
+    "labels": ["0:00", "4:00", "8:00", "12:00", "16:00", "20:00", "23:59"],
+    "values": [20, 15, 85, 45, 90, 30, 25]
+  },
+  "airQuality": {
+    "currentAQI": 38,
+    "status": "Good"
+  },
+  "energy": {
+    "currentLoad": 1393,
+    "peakDemand": 1650,
+    "renewableMix": 42,
+    "surgePrediction": 15
+  },
+  "waste": {
+    "labels": ["North", "South", "East", "West", "Central"],
+    "values": [82, 45, 91, 64, 33],
+    "trucksActive": "12/15",
+    "efficiency": "80.8%"
+  },
+  "alerts": [
+    {
+      "id": 1,
+      "type": "Traffic",
+      "severity": "High",
+      "title": "Multi-vehicle collision",
+      "location": "Highway 101, Exit 45",
+      "time": "2026-02-21 14:39:56"
+    },
+    {
+      "id": 2,
+      "type": "Air Quality",
+      "severity": "Medium",
+      "title": "AQI levels rising",
+      "location": "Downtown District",
+      "time": "2026-02-21 14:39:56"
+    }
+  ]
+}
